@@ -26,11 +26,13 @@ https://live.koryocdn.org/ryongnamsan/index.m3u8
 #EXTINF:-1 tvg-id="SportsTelevision.kp@HD" group-title="🇰🇵 Coreia do Norte" tvg-logo="https://koryofront.org/sports-logo.png",Sports Television (720p) [Not 24/7]
 https://live.koryocdn.org/sports/index.m3u8
 
+#EXTINF:-1 tvg-id="Mansudae" tvg-name="Mansudae TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Mansudae_TV_logo.png" group-title="🇰🇵 Coreia do Norte",Mansudae TV (Fim de Semana)
+https://live.koryocdn.org/mansudae/index.m3u8
+
 #EXTINF:-1 tvg-id="Ryongnamsan" tvg-name="Ryongnamsan TV" tvg-logo="https://koryofront.org/ryongnamsan-logo.png" group-title="🇰🇵 Coreia do Norte",Ryongnamsan TV (Educação)
 http://122.202.129.136:1935/live/ch4/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Mansudae" tvg-name="Mansudae TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Mansudae_TV_logo.png" group-title="🇰🇵 Coreia do Norte",Mansudae TV (Fim de Semana)
-rtmp://122.202.129.136:1935/live/ch2
+
 
 #EXTINF:-1 tvg-id="KCS" tvg-name="KCS" tvg-logo="https://i.imgur.com/HvFpGeH.png" group-title="🇰🇵 Coreia do Norte",Coreia Esportes (KCS)
 http://122.202.129.136:1935/live/ch3/playlist.m3u8
