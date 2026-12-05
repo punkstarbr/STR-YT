@@ -1,103 +1,52 @@
-#EXTM3U url-tvg="https://epg.pw/xmltv/epg_CN.xml.gz https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-#EXTINF:-1 tvg-id="494998" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",CCTV+ 3
-#EXTVLCOPT:network-caching=1000
-https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL3.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="494985" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",CCTV+ 1
-#EXTVLCOPT:network-caching=1000
+#EXTM3U url-tvg="https://epg.pw/xmltv/epg_CN.xml.gz"
+#EXTINF:-1 tvg-id="545932" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="CHINA",CCTV-1 综合
+http://74.91.26.218:82/live/cctv1hd.m3u8
+#EXTINF:-1 tvg-id="545945" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" group-title="CHINA",CCTV-13 新闻
+http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png" group-title="CHINA",CGTN
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
+#EXTINF:-1 tvg-logo="https://www.cctvplus.com/style/img/logo.png" group-title="CHINA",CCTV+ 1
+#EXTVLCOPT:http-referrer=https://www.cctvplus.com/
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="494986" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",CCTV+ 2
-#EXTVLCOPT:network-caching=1000
+#EXTINF:-1 tvg-logo="https://www.cctvplus.com/style/img/logo.png" group-title="CHINA",CCTV+ 2
+#EXTVLCOPT:http-referrer=https://www.cctvplus.com/
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Red-Bull-TV.png" group-title="CHINA",Red Bull TV
-#EXTVLCOPT:network-caching=1000
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
-#EXTINF:-1 tvg-id="494988" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",CCTV+ 4
-#EXTVLCOPT:network-caching=1000
+#EXTINF:-1 tvg-logo="https://www.cctvplus.com/style/img/logo.png" group-title="CHINA",CCTV+ 3
+#EXTVLCOPT:http-referrer=https://www.cctvplus.com/
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL3.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.cctvplus.com/style/img/logo.png" group-title="CHINA",CCTV+ 4
+#EXTVLCOPT:http-referrer=https://www.cctvplus.com/
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL4.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",上虞新闻综合
-#EXTVLCOPT:network-caching=1000
-http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",上虞新商都
-#EXTVLCOPT:network-caching=1000
-http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",上虞經濟文化
-#EXTVLCOPT:network-caching=1000
-http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",余姚姚江文化
-#EXTVLCOPT:network-caching=1000
-http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",余姚新闻综合
-#EXTVLCOPT:network-caching=1000
-http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",前郭综合
-#EXTVLCOPT:network-caching=1000
-http://stream2.jlntv.cn/qg/sd/live.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",四平新闻综合
-#EXTVLCOPT:network-caching=1000
-http://stream2.jlntv.cn/sptv/sd/live.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",宿州公共
-#EXTVLCOPT:network-caching=1000
-http://live.ahsz.tv/video/s10001-ggpd/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",宿州新闻综合
-#EXTVLCOPT:network-caching=1000
-http://live.ahsz.tv/video/s10001-szzh/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",宿州科教
-#EXTVLCOPT:network-caching=1000
-http://live.ahsz.tv/video/s10001-kxjy/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",嵊州综合
-#EXTVLCOPT:network-caching=1000
-http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
-#EXTINF:-1 tvg-id="539752" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",延边新闻综合
-#EXTVLCOPT:network-caching=1000
-http://stream2.jlntv.cn/jlyb/sd/live.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",新昌休闲影视
-#EXTVLCOPT:network-caching=1000
-http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",江津新闻综合
-#EXTVLCOPT:network-caching=1000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/cachemiao/m3u-logos/main/tv/浙江上虞新闻综合.png" group-title="CHINA",上虞新闻综合
+https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/cachemiao/m3u-logos/main/tv/浙江上虞新商都.png" group-title="CHINA",上虞新商都
+https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
+#EXTINF:-1 group-title="CHINA",上虞经济文化
+https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/cachemiao/m3u-logos/main/tv/浙江余姚新闻综合.png" group-title="CHINA",余姚新闻综合
+https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
+#EXTINF:-1 group-title="CHINA",余姚姚江文化
+https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
+#EXTINF:-1 group-title="CHINA",嵊州新闻综合
+https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
+#EXTINF:-1 group-title="CHINA",新昌生活频道
+https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+#EXTINF:-1 group-title="CHINA",萧山综合
+https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+#EXTINF:-1 group-title="CHINA",延边新闻综合
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://stream2.jlntv.cn/jlyb/sd/live.m3u8
+#EXTINF:-1 group-title="CHINA",四平新闻综合
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://stream2.jlntv.cn/sptv/sd/live.m3u8
+#EXTINF:-1 group-title="CHINA",集安综合
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://stream2.jlntv.cn/ja/sd/live.m3u8
+#EXTINF:-1 group-title="CHINA",江津新闻综合
 http://222.179.155.21:1935/ch1.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",江津经济生活
-#EXTVLCOPT:network-caching=1000
-http://222.179.155.21:1935/ch0.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",绍兴影视
-#EXTVLCOPT:network-caching=1000
-http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",绍兴综合
-#EXTVLCOPT:network-caching=1000
-http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",萬州三峽移民
-#EXTVLCOPT:network-caching=1000
-http://123.146.162.24:8017/c2F0hmi/1000/live.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",萬州影視文藝
-#EXTVLCOPT:network-caching=1000
-http://123.146.162.24:8017/d4ceB1a/1000/live.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",萬州科教頻道
-#EXTVLCOPT:network-caching=1000
-http://123.146.162.24:8017/Cz7WPb8/800/live.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",萬州綜合頻道
-#EXTVLCOPT:network-caching=1000
-http://123.146.162.24:8017/iTXwrGs/800/live.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Red-Bull-TV.png" group-title="CHINA",红牛REDBULL TV
-#EXTVLCOPT:network-caching=1000
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",荣昌综合
-#EXTVLCOPT:network-caching=1000
+#EXTINF:-1 group-title="CHINA",荣昌综合
 http://183.64.181.25:40023/rongchang01.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",萧山新闻综合
-#EXTVLCOPT:network-caching=1000
-http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",蕭山生活頻道
-#EXTVLCOPT:network-caching=1000
-http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",集安综合
-#EXTVLCOPT:network-caching=1000
-http://stream2.jlntv.cn/ja/sd/live.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",靖江新闻綜合
-#EXTVLCOPT:network-caching=1000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/cachemiao/m3u-logos/main/tv/江苏靖江新闻.png" group-title="CHINA",靖江新闻综合
 http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",餘姚姚江文化
-#EXTVLCOPT:network-caching=1000
-http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
-#EXTINF:-1 tvg-id="CGTN.en" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTN.png" group-title="CHINA",CGTN
-#EXTVLCOPT:network-caching=1000
-https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
+#EXTINF:-1 group-title="CHINA",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
