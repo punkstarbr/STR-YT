@@ -18,6 +18,8 @@ https://gitlab.com/movrey/movrel/-/raw/main/telecinco.m3u8
 #EXTINF:-1 tvg-id="laSexta.es" tvg-name="La Sexta" group-title="ESPANHA - NACIONAIS" tvg-logo="https://graph.facebook.com/lasextatv/picture?width=200&height=200",La Sexta
 https://gitlab.com/movrey/movrel/-/raw/main/sexta.m3u8
 #EXTINF:-1 tvg-id="LaSeptima.TV" tvg-name="La Séptima" group-title="ESPANHA - NACIONAIS" tvg-logo="https://raw.githubusercontent.com/punkstarbr/STR-YT/main/logos/la_septima.png",La Séptima
+#EXTVLCOPT:http-referrer=https://kcnawatch.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
 
 #EXTINF:-1 tvg-id="ChileVision.cl" tvg-name="Chilevisión" group-title="CHILE - NACIONAIS" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png",Chilevisión
