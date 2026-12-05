@@ -1,15 +1,17 @@
 #EXTM3U x-tvg-url="https://epg.one/epg.xml.gz"
 
-#EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV SD" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",Korean Central Television (KCTV) (576p)
-#EXTVLCOPT:http-referrer=https://kcnawatch.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
-https://streamer.nknews.org/tvdash/stream.mpd
-
 #EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV HD" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",KCTV (Korean Central TV) (1080p HD)
 https://live.koryocdn.org/kctv/index.m3u8
 
 #EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@HD" group-title="🇰🇵 Coreia do Norte" tvg-logo="https://koryofront.org/kctv-logo.png",Korean Central Television (KCTV) (1080p) [Not 24/7]
 https://stream.intchoson.com/kctv/main_stream.m3u8
+
+#EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV SD" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",Korean Central Television (KCTV) (576p)
+#EXTVLCOPT:http-referrer=https://kcnawatch.org/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://streamer.nknews.org/tvdash/stream.mpd
+
+
 
 #EXTINF:-1 tvg-id="Ryongnamsan" tvg-name="Ryongnamsan TV" tvg-logo="https://koryofront.org/ryongnamsan-logo.png" group-title="🇰🇵 Coreia do Norte",Ryongnamsan TV (Educação)
 http://122.202.129.136:1935/live/ch4/playlist.m3u8
