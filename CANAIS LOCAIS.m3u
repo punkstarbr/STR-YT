@@ -1,1 +1,173 @@
-
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml,https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz"
+#EXTINF:-1 tvg-id="GLOBO SP" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",Globo SP
+http://streaming.sattvgo.com.br/GLOBO_HD/index.m3u8
+#EXTINF:-1 tvg-id="RECORD - Sao Paulo" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/record-br.png" group-title="TV Aberta",Record
+https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
+#EXTINF:-1 tvg-id="SBT São Paulo" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/sbt-br.png" group-title="TV Aberta",SBT
+https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+#EXTINF:-1 tvg-id="BAND HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/band-br.png" group-title="TV Aberta",Band
+https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+#EXTINF:-1 tvg-id="REDE TV! São Paulo" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/rede-tv-br.png" group-title="TV Aberta",RedeTV!
+http://186.219.52.187/rede_tv/index.m3u8
+#EXTINF:-1 tvg-id="TV BRASIL" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-brasil-br.png" group-title="TV Aberta",TV Brasil
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="CULTURA HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-cultura-br.png" group-title="TV Aberta",TV Cultura
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+#EXTINF:-1 tvg-id="TV APARECIDA HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-aparecida-br.png" group-title="TV Aberta",TV Aparecida
+https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
+#EXTINF:-1 tvg-id="RECORD NEWS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/record-news-br.png" group-title="TV Aberta",Record News
+https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
+#EXTINF:-1 tvg-id="Rede Brasil HD" tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F0049b33f9d70ac2fbea58163c3053423.webp&output=png" group-title="TV Aberta",Rede Brasil
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Xsports HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png" group-title="TV Aberta",X Sports
+https://pb-r54iiecsw1gj5.akamaized.net/XSports.m3u8
+#EXTINF:-1 tvg-id="FUTURA HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/futura-br.png" group-title="TV Aberta",Futura
+http://186.219.52.187/futura/index.m3u8
+#EXTINF:-1 tvg-id="TV Camara" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-camara-br.png" group-title="Canais Abertos",TV Câmara
+https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-id="Canal GOV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/canal-gov-br.png" group-title="Canais Abertos",Canal Gov
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a6/Canal_sa%C3%BAde_logo.png" group-title="Canais Abertos",Canal Saúde
+https://cdn.aws.eitvcloud.com/account351-i1495/event/canalsaude/auto.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Fa70f301cf22c4c8ce874d3ebb383fc93.webp&output=png" group-title="Regionais",SIC TV - RO
+https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Fdf0c35517ab2f2e9e6e63c1808730694.webp&output=png" group-title="Regionais",Band Belém (RBA TV) - PA
+https://streaming.gruporba.com.br/rba.m3u8
+#EXTINF:-1 tvg-logo="https://www.tvguajara.com.br/public/97920-2024-05-31.jpeg" group-title="Regionais",SBT TV Guajará - PA
+https://video05.logicahost.com.br/tvguajara/tvguajara/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/TV_Meio_Norte_2025_logo.jpg/330px-TV_Meio_Norte_2025_logo.jpg" group-title="Regionais",Rede Meio Norte - PI
+https://maystreaming.cloudecast.com/redemeio/index.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/pt/thumb/c/cf/Logotipo_TV_Cidade_Verde.png/330px-Logotipo_TV_Cidade_Verde.png" group-title="Regionais",SBT TV Cidade Verde - PI
+https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Fcb11c7b420ed0d82de6c3403ee72f3d9.webp&output=png" group-title="Regionais",TV Metrópole - CE
+https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/clOgB04hnsgdtk-nrC3pNsKyr7yyLtrPJT6N17O9_tajwyCq_W0AwjTbSdhVHbF-CCQj_16TRg=s160-c-k-c0x00ffffff-no-rj" group-title="Regionais",TV Padre Cícero - CE
+https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.tvaracati.com.br/images/Logotipos/nova_logo2_300x100.png" group-title="Regionais",TV Aracati - CE
+https://video04.logicahost.com.br/tvaracati/tvaracati/chunklist_w328778514.m3u8
+#EXTINF:-1 tvg-logo="https://sertaotvceara.com.br/wp-content/themes/rubik/assets/logo-sertao-tv.png" group-title="Regionais",Sertão TV - CE
+https://video11.logicahost.com.br/sertaotv/sertaotv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.portaldiario.com.br/wp-content/themes/tema/img/icon-header-tv-diario-sertao2.png" group-title="Regionais",TV Diário do Sertão - PB
+https://5ffab78b24f94.streamlock.net/pdsertaotv/pdsertaotv/chunklist_w2127823782.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F110dc69961f53b604896728c8b491152.webp&output=png" group-title="Regionais",TV Câmara João Pessoa - PB
+https://video05.logicahost.com.br/camarajp/camarajp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Fda71246da26ad0c4fcf162403af83225.webp&output=png" group-title="Regionais",TV Pajeú - PE
+https://video05.logicahost.com.br/tvpajeu/tvpajeu/chunklist_w913234747.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F724e6dee71d557094e066a6b9855ca8f.webp&output=png" group-title="Regionais",TV Sol - PE
+https://video05.logicahost.com.br/tvsol/tvsol/chunklist_w702936774.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F1bbe7e180925804f87b2c65989332f33.webp&output=png" group-title="Regionais",RedeTV! São Luís - MA
+https://stmv1.srvif.com/tvsaoluis8/tvsaoluis8/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F74a615920288577b11ec8ae78badf28b.webp&output=png" group-title="Regionais",Rede UTV
+https://utvsoultv.acessaradios.com.br/utvsoultv/utvsoultv.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F2322d929ab7c617fbab73beb02b6d7f7.webp&output=png" group-title="Regionais",TV Metropolitana - RJ
+https://stmv1.samcast.com.br/junior4319/junior4319/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Fe6aa0ad770325c0c0b656ab54716e542.webp&output=png" group-title="Regionais",TV Max - RJ
+https://video09.logicahost.com.br/tvmax/tvmax/chunklist_w1126990452.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F2f482da2bd0fadbff4843b5734ca1c9a.webp&output=png" group-title="Regionais",TV Portal Fala Litoral - SP
+https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/chunklist_w221710006.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/GXLIgNLDg6SMyigTzAgcnZs7fDZDN-sD8yLp5tC-IrFBrGe5UpT3i_cC43cdnQRdNnZ4gUKP_A=s900-c-k-c0x00ffffff-no-rj" group-title="Regionais",TV Aleal - AL
+https://5c483b9d1019c.streamlock.net/staffvideotv/staffvideotv/chunklist_w1993324451.m3u8
+#EXTINF:-1 tvg-logo="https://www.al.ba.gov.br/images/shared/logo.png" group-title="Regionais",TV ALBA - BA
+https://live.mediastreaming.com.br/alba/cdn.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Ff803d116d416bb20cfeec57f48abde60.webp&output=png" group-title="Regionais",TV Brasil Central - GO
+https://tbc.zoeweb.tv/tbc/tbc/master.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/Nw3Wmvgdcm9xOQK-UzAcfjSZnu4zho3Mrkeb4KwztlZBTQx8zuEz0C17bGYJLvvYdN57omljiw=s48-c-k-c0x00ffffff-no-rj" group-title="Regionais",TVCB - GO
+https://stmv2.samcast.com.br/dermeval8653/dermeval8653/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ESyDQRI-1F2l6_BZNqYZUTOKfYfA3BKTMdHO8blvol-IMDkj4MgPR2YfEPSq0sdpJ5CKanPV=s160-c-k-c0x00ffffff-no-rj" group-title="Regionais",TV Alego - GO
+https://ngbvqmbygn.zoeweb.tv/alegolive/ngrp:alegolive_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Ff2afc3b483887faa74817c62ee6b8d67.webp&output=png" group-title="Regionais",Record TV Conquista - MS
+http://tvconquistalrv.duckdns.org:8080/hls/tvconquistalrv.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/pt/thumb/d/d2/LOGO_TV_PANTANAL.png/330px-LOGO_TV_PANTANAL.png" group-title="Regionais",TV Pantanal - MS
+https://59d39900ebfb8.streamlock.net/tvpantanalms/tvpantanalms/chunklist_w1997466154.m3u8
+#EXTINF:-1 tvg-logo="https://www.viamorena.com/wp-content/uploads/2017/07/logo1.png" group-title="Regionais",Viamorena - MS
+https://video01.logicahost.com.br/viamorena01/viamorena01/chunklist_w38565330.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/record-br.png" group-title="Regionais",Record TV Vila Real - MT
+https://5a2b083e9f360.streamlock.net:443/tvmt/tvmt.sdp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F0d6e131a712a2cfb16a95ebc9455ea0f.webp&output=png" group-title="Regionais",TV Londres - MT
+https://cdn.tvlondres.com/8744_push_3653_001/05a4e5d3c1769a61f8350e4fc677a4a5.sdp/8744_push_3653_001/Tvlondres/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F96ed4934fbcf5351314bfabfd78a976c.webp&output=png" group-title="Regionais",Rede Minas - MG
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/chunklist_w1642350627_b2771072.m3u8
+#EXTINF:-1 tvg-logo="https://www.wtjtvminas.com.br/public/57560-2025-04-28.png" group-title="Regionais",TV WTJ - MG
+https://video02.logicahost.com.br/wtjtvminas/wtjtvminas/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/RFTV_logo_2023.png/330px-RFTV_logo_2023.png" group-title="Regionais",Rede Família
+https://tv03.zas.media:1936/rftv/rftv/chunklist_w1301797576.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/pt/thumb/e/e1/Logotipo_da_Rede_Super_%282021%29.png/330px-Logotipo_da_Rede_Super_%282021%29.png" group-title="Regionais",Rede Super
+https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://combrasiltv.com.br/og.png" group-title="Regionais",COM Brasil - SP
+https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F00bb19faeb0ea5b2ca8adcfcbaa1249c.webp&output=png" group-title="Regionais",TV Cidade de Petrópolis - RJ
+https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://pa-str.srvsite.com/arquivos/7140/cabecalho-7140-20240911033310.png" group-title="Regionais",Nova TVI Petrópolis - RJ
+https://stmv8.samcast.com.br/novatvi2098/novatvi2098/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F6def3a6fb419b01e142b1cc710fd0886.webp&output=png" group-title="Regionais",TV Guarulhos - SP
+https://br5093.streamingdevideo.com.br/tvguarulhos/tvguarulhos/chunklist_w1676600778.m3u8
+#EXTINF:-1 tvg-logo="https://www.tvvotorantim.com.br/logo.png" group-title="Regionais",TV Votorantim - SP
+https://br5093.streamingdevideo.com.br/tvv/tvv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F58399bd0987147a2d4380e3a8cdbee1c.webp&output=png" group-title="Regionais",TV Videonews - SP
+https://video01.logicahost.com.br/tvideonews/tvideonews/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Ftvjsid.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FSimbolo-tv-Jsid-sem-fundo-2.png&output=png" group-title="Regionais",TV J.SID
+https://video05.logicahost.com.br/tvjsid/tvjsid/chunklist_w1649396603.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lJp7L3CsUtoBUenR_dep_44ZJds7ayfSfK4SAMjIEOqSQ=s160-c-k-c0x00ffffff-no-rj" group-title="Regionais",Rede Canal 10
+https://stmv1.samcast.com.br/marcos8177/marcos8177/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Fa028c26309735d904e33cedec1a011e6.webp&output=png" group-title="Regionais",Rede SPTV
+https://video01.logicahost.com.br/websptv/websptv/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/rstvrs/picture?type=large" group-title="Regionais",RS TV - RS
+https://video03.logicahost.com.br/rstv/rstv/chunklist_w1194207943.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Ffb6da5dab7f3e21853e5719473fc29f0.webp&output=png" group-title="Regionais",TVE RS
+http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Logotipo_da_TV_Pampa_%282021%29.png/330px-Logotipo_da_TV_Pampa_%282021%29.png" group-title="Regionais",TV Pampa - RS
+https://video04.logicahost.com.br/tvpampa/tvpampa/chunklist_w114853363.m3u8
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/174dc0_d9f76d34ecad4b0c980fa806a2d18231~mv2.png/v1/fill/w_78,h_75,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20TV%20Gramado%20Oficial.png" group-title="Regionais",TV Gramado - RS
+https://isaocorp.cloudecast.com/tvgramado/index.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/T-eTChms7II3Qipejn4G7ihHH1v2vRfcssczCd9nnyHJQ01zt-L_KOMdM-cNWhFdjW4v3HlTow=s900-c-k-c0x00ffffff-no-rj" group-title="Regionais",CATVE - PR
+http://wowza4.catve.com.br:1935/live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Fe77ec3ec8016c9fd59aead82a6eca6db.webp&output=png" group-title="Regionais",RedeTV! Paraná - PR
+https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Thumb-parana-turismo.jpg/330px-Thumb-parana-turismo.jpg" group-title="Regionais",TV Paraná Turismo - PR
+http://200.189.113.201/hls/tve.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Fa727b67cbcd3f6644f083c1f3e84468f.webp&output=png" group-title="Regionais",TV Boqueirão - PR
+https://srv3.zcast.com.br/tvboqueirao/tvboqueirao/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.canaldez.com.br/res/site/images/icons/logoCanalDez.webp" group-title="Regionais",TV Canal Dez
+https://canaldez.acessaradios.com.br/canaldez/canaldez/chunklist_w1649768698.m3u8
+#EXTINF:-1 tvg-logo="https://topmixtv.com.br/wp-content/uploads/2025/09/logomarca.png" group-title="Regionais",Top Mix TV
+https://video03.logicahost.com.br/topmixtv/topmixtv/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F775da338d2d26bef54d0537d28580367.webp&output=png" group-title="Regionais",TV CNB
+https://5cf4a2c2512a2.streamlock.net/tvcnb/tvcnb/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Fc15e9e9796912ff00a4717b498485b36.webp&output=png" group-title="Regionais",TV Clube Web
+https://5c483b9d1019c.streamlock.net/8186/8186/chunklist_w1063983608.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/tvitape/picture?type=large" group-title="Regionais",TV Itapê - SC
+https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
+#EXTINF:-1 tvg-logo="https://www.tvbrusque.com.br/img/2b2e679d09412a8c4f529aea8d0a1970.png" group-title="Regionais",TV Brusque - SC
+https://video01.logicahost.com.br/tvbrusque/tvbrusque/chunklist_w345107382.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Fbf002340b5696c7994425ad6b4c9e201.webp&output=png" group-title="Regionais",TVR Sul - SC
+https://5a57bda70564a.streamlock.net/tvrsul/tvrsul.sdp/chunklist_w1525695506.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/tvcpanorama/picture?type=large" group-title="Regionais",TVC Panorama
+https://tv02.zas.media:1936/panorama/panorama/chunklist_w1485483103.m3u8
+#EXTINF:-1 tvg-logo="https://vrtchannel.tv.br/wp-content/uploads/2025/02/VRT_LOGO_PRETO-01-1.png" group-title="Regionais",VRT Channel
+https://sistemavrt2023.vrtchannel.tv.br:3626/hybrid/play.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Fa8e39091da69024e5c906a68eab8d059.webp&output=png" group-title="Regionais",TV A Oitava - CE
+https://video05.logicahost.com.br/tvoitava/tvoitava/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2Fe1b07d5e7f7527ec213b97d55987a14a.webp&output=png" group-title="Regionais",TV Luzilândia - PI
+https://cdn-luzilandi-10589.ciclano.io:1443/luzilandi-10589/luzilandi-10589/chunklist_w666875693.m3u8
+#EXTINF:-1 tvg-logo="https://www.adessotv.com.br/images/layout/logo.png" group-title="Variedades",Adesso TV - RS
+https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/lTDvfLCFAuH1iRaeyv4zGceGMxfU-9m1dEb29I17ohCuvqQogklD9VuB-NepvLJ9eVKcS9WEvGMCidfWVcNqgpc=s0-br30" group-title="Variedades",Auge TV
+https://video01.logicahost.com.br/canalaugetv/canalaugetv/chunklist_w1875588192.m3u8
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/e0e9ad_27a27d9c3fee4ba78b48644a8b7bcd36~mv2.png" group-title="Variedades",Astral TV - SP
+https://isaocorp.cloudecast.com/astraltv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/pzIO3Lur6TGZfC5r99HDdwPObrQikmJDI3lnXJKx4AfmVyYvcF4q45MeQa63YdPaMFKPFl8E=s160-c-k-c0x00ffffff-no-rj" group-title="Variedades",Bem Melhor - SC
+https://cdn.jmvstream.com/w/LVW-8538/LVW8538_KBtZ9UMIZn/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/KrDkS1CatpiRPVjMXELq8dlngFrLXqGAa7af31JFEB8YS-Ea4Cnrycvi5QeEQIOKhq1dI6Nuc0fYY3_nlMPT-ro=s512" group-title="Variedades",Nova Era TV - SC
+http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
+#EXTINF:-1 tvg-logo="https://poop.tv.br/wp-content/uploads/2024/06/cropped-logo-pooptv-scaled-142x108.png" group-title="Variedades",Poop TV
+http://200.194.238.229:8383/live/primer/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.cxtv.com.br%2Fimg%2FTvs%2FLogo%2Fwebp-l%2F5a0ca2ab1c68adcde7bf577af87071b8.webp&output=png" group-title="Variedades",D+ TV - SP
+https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://clubecanais.com.br/uploads/logos/logo_18_1792592357.png" group-title="Variedades",Coletiva TV
+https://video02.logicahost.com.br/coletivatv/coletivatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://primertv.com.br/img/logo.png" group-title="Variedades",Primer TV - SC
+https://stream.ichibantv.com:3522/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nYROtoUa3u4qvQdS_nNW5yxtz16RnoegaUKdYwPDAoNZU=s900-c-k-c0x00ffffff-no-rj" group-title="Variedades",Hollywire
+https://hwusassai.bozztv.com/HD3400/HD3400.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/LGEvkDCvdkfA3ssf155gu1VL-OQloEoALe7AeE8H9ghiBxDMDf5ysrWJYR1O1uMNiyVBTtK7fQ=s160-c-k-c0x00ffffff-no-rj" group-title="Variedades",BrazilTV - EUA
+https://cbtvnow.com:5866/hls/livest2024.m3u8
