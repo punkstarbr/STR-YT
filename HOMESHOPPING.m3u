@@ -1,5 +1,15 @@
 #EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_DE.xml,https://epg.pw/xmltv/epg_US.xml,https://epg.pw/xmltv/epg_RU.xml,https://epg.pw/xmltv/epg_CA.xml,https://epg.pw/xmltv/epg_GB.xml"
 
+
+#EXTINF:-1 group-title="HOME SHOPPING" tvg-id="9186" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/qvc-uk.png",QVC UK (540p) (Reino Unido)
+https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
+
+#EXTINF:-1 group-title="HOME SHOPPING" tvg-id="464796" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/qvc-3-us.png",QVC3 (720p) (Estados Unidos)
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
+
+#EXTINF:-1 group-title="HOME SHOPPING" tvg-id="464816" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/qvc-2-us.png",QVC2 (720p) (Estados Unidos)
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
+
 #EXTINF:-1 group-title="HOME SHOPPING" tvg-id="465194" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/gem-shopping-network-us.png",Gem Shopping Network (1080p) (Estados Unidos)
 https://amg01460-gemshoppingnetw-gem-ono-x662c.amagi.tv/playlist.m3u8
 
@@ -21,11 +31,9 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3
 #EXTINF:-1 group-title="HOME SHOPPING" tvg-logo="https://www.kaufbei.tv/out/apex_kaufbei/img/favicons/favicon_512x512.png",KaufBei TV (720p) (Alemanha)
 https://elephant.t62a.com/hls/8103/index.m3u8
 
-#EXTINF:-1 group-title="HOME SHOPPING" tvg-id="464796" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/qvc-3-us.png",QVC3 (720p) (Estados Unidos)
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
+#EXTINF:-1 group-title="HOME SHOPPING" tvg-id="464751" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hsn-us.png",HSN Home Shopping Network (720p) (Estados Unidos)
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8
 
-#EXTINF:-1 group-title="HOME SHOPPING" tvg-id="464816" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/qvc-2-us.png",QVC2 (720p) (Estados Unidos)
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
 
 #EXTINF:-1 group-title="HOME SHOPPING" tvg-id="465325" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/shop-lc-us.png",Shop LC (1080p) (Estados Unidos)
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/master.m3u8
@@ -39,11 +47,7 @@ https://tscamd.akamaized.net/hls/live/503340/TSCLive/master.m3u8
 #EXTINF:-1 group-title="HOME SHOPPING" tvg-id="6025" tvg-logo="https://uvi.ru/preview.jpg",Ювелирочка ТВ (1080p) (Rússia)
 https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
 
-#EXTINF:-1 group-title="HOME SHOPPING" tvg-id="464751" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hsn-us.png",HSN Home Shopping Network (720p) (Estados Unidos)
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8
 
-#EXTINF:-1 group-title="HOME SHOPPING" tvg-id="9186" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/qvc-uk.png",QVC UK (540p) (Reino Unido)
-https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
 
 #EXTINF:-1 group-title="HOME SHOPPING" tvg-id="9230" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tjc-the-jewellery-channel-uk.png",TJC (1080p) (Reino Unido)
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
