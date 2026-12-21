@@ -15,3 +15,8 @@ https://stream.smotrim.ru/hls2/russia_24/playlist_3.m3u8
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="334" tvg-name="Moskva 24" tvg-logo="https://cdn.epg.one/img/334.png" group-title="RUSSIA",Москва 24 HD
 https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
+#EXTINF:-1 tvg-id="740" tvg-name="Karusel" tvg-logo="https://cdn.epg.one/img/740.png" group-title="RUSSIA",Карусель
+https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
+#EXTINF:-1 tvg-id="2473" tvg-name="Tolk" tvg-logo="https://cdn.epg.one/img/2473.png" group-title="RUSSIA",ТОЛК
+https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
+
