@@ -1,5 +1,4 @@
 #EXTM3U
-#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz"
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://i.mjh.nz/PlutoTV/br.xml.gz"
 #EXTINF:-1 tvg-id="Rai1.it" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/1-rai1.png" group-title="Italia",Rai 1 HD
 https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8
