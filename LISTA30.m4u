@@ -1,44 +1,25 @@
-#EXTM3U
+#EXTM3U url-tvg="https://epg.pw/xmltv/epg.xml.gz,https://iptv-epg.org/files/epg-tr.xml.gz"
 
-#EXTM3U url-tvg="https://epg.pw/xmltv/epg.xml.gz"
-
-#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="NHK_World_Japan" tvg-name="NHK World Japan" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTudMUOp_W9esfXxP4kjduIAXZoQAKliKyj4uirNalhfVp6KvCuJKxrS46lEw&s",NHK World Japan (1080p)
+#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="9430" tvg-name="NHK World Japan" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/nhk-world-japan-int.png",NHK World Japan
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 
-#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="Mekameleen_TV" tvg-name="Mekameleen TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMZu7S7q3DOwIXtf_e9OLBqjhSWESBt7dP8UnixvT7T2P37LPOoFzFfuwLfw&s",Mekameleen TV (1080p)
+#EXTINF:-1 group-title="INTERNATIONAL" tvg-name="Mekameleen TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/45/%D9%82%D9%86%D8%A7%D8%A9_%D9%85%D9%83%D9%85%D9%84%D9%8A%D9%86.jpg",Mekameleen TV
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="RTP_3" tvg-name="RTP3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpOJ1_M2LtqmfImi1MzxEz2SwXBA0F-J0iwQ0FJZgtM4W-_9XghqW8dktZSw&s",RTP3 (720p)
-https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
+#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="465298" tvg-name="The Young Turks" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tyt-us.png",The Young Turks
+https://amg01220-amg01220c1-firetv-us-5111.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="Wall_Street_Journal" tvg-name="The Wall Street Journal" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm-Lo4zVOk57PJuanSo7_-DUpUFX2dbPzuqfAQekwwVxlnUgkBk5nuw10V1vo&s",The Wall Street Journal Live (720p)
-https://d155hi8td9k2ns.cloudfront.net/out/wapo-medialive3-rtmp/live.m3u8
+#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="7101" tvg-name="Mir 24" tvg-logo="https://epg.pw/media/images/epg/2024/06/08/20240608032055151942_36.png",Mir 24
+https://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 
-#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="The_Young_Turks" tvg-name="The Young Turks" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJMwPHJfqZWsPH6zi8vpPjErxgVO2IumE2dLctELExdkMoYwaB3YRrMwCUbtE&s",The Young Turks (TYT)
-https://tyt-xumo-us.amagi.tv/hls/amagi_hls_data_tytnetwor-tyt-xumo/CDN/master.m3u8
+#EXTINF:-1 group-title="INTERNATIONAL" tvg-name="Rudaw TV" tvg-logo="https://www.rudaw.net/favicon/android-chrome-512x512.png",Rudaw TV
+https://live.rudaw.net/hls/rudaw-tv/master.m3u8
 
-#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="Mir_24" tvg-name="Mir 24" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTplnJbDxNcX5CSLXOmza8f3WsIGWS137qpkxnDoUS2bjF1sAPQ2q3kbP8Cuw&s",Mir TV - Mir 24
-http://5.188.159.128:8070/mir_24/index.m3u8
+#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="TGRTHaber.tr" tvg-name="TGRT Haber" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tgrt-haber-tr.png",TGRT Haber
+https://canli.tgrthaber.com/tgrt.m3u8
 
-#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="Rudaw_TV" tvg-name="Rudaw TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRyX5gM1qgKBwvN4jiFD89GjQ4edKxUJ5qvZfBb-s6Pv8pyvIeiF-K8GWf6A&s",Rudaw TV (1080p)
-https://svs.itworkscdn.net/rudawlive/rudawlive.smil/playlist.m3u8
+#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="2756" tvg-name="DW English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/dw-english-int.png",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 
-#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="TGRT_Haber" tvg-name="TGRT Haber" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBUVFUbQjCfxmMpggBedM_I9WgjosNlUDQfUdwXKxG5S8fOn2CkuukDLnpKQ&s",TGRT Haber (360p)
-https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8
-
-#EXTM3U url-tvg="https://epg.pw/xmltv/epg.xml.gz"
-
-#EXTINF:-1 group-title="IPFOX FILMES" tvg-name="IPFox Movies Action" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmZhY__Ap_EoZ0A5BNDmKf1yXSUSZq_noLNAAXfvI-AMv35SCibvAQnEa2w7o&s",|Fox| IPFox Movies Action
-http://red.ipfox.org:8080/1234/12345678/7
-
-#EXTINF:-1 group-title="IPFOX FILMES" tvg-name="IPFox Movies Comedy" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0-Ry_Dx2f-kV2BngGWX3w7TDo4DaNDrB3vPUodXNu85ZLAZDsswxu4dQV-g&s",|Fox| IPFox Movies Comedy
-http://red.ipfox.org:8080/1234/12345678/11
-
-#EXTINF:-1 group-title="IPFOX FILMES" tvg-name="Netflix 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPgQ8n2ISf3zhnuqGjCeWTp20nxH8kFBCoZF_m9V7d5POr5BvWl08-y5YR0w&s",|Fox| Netflix 1
-http://red.ipfox.org:8080/1234/12345678/31918
-
-#EXTINF:-1 group-title="ESPORTES" tvg-id="beIN_SPORTS_PREMIUM_1" tvg-name="beIN Sports Premium 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsWEldu-AMV_8MIw5u6E0y4Z6MOm8Cm4xTqa_8QfdX2CKxJKcwGdMivHEZ1_A&s",beIN Sport Premium 01 (720P)
-http://red.ipfox.org:8080/1234/12345678/31529
-
-#EXTINF:-1 group-title="ESPORTES" tvg-id="beIN_SPORTS_1" tvg-name="beIN Sports 1" tvg-logo="https://raw.githubusercontent.com/punkstarbr/STR-YT/main/logos/bein_sports_1.png",beIN Sport 01 (480P)
-http://red.ipfox.org:8080/1234/12345678/31555
+#EXTINF:-1 group-title="INTERNATIONAL" tvg-id="France24English" tvg-name="France 24 English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/france-24-english-int.png",France 24 English
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
