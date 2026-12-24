@@ -1,48 +1,48 @@
 #EXTM3U url-tvg="https://epg.kanya.io/us/guide.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/ca.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/us.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PBS/all.xml.gz"
 
-#EXTINF:-1 tvg-id="ABCNewsLive.us@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC39000171G_20261104T180551SQUARE.png" group-title="News",ABC News Live
+#EXTINF:-1 tvg-id="ABCNewsLive.us@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC39000171G_20261104T180551SQUARE.png" group-title="NEWSWORLD",ABC News Live
 https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
 
-#EXTINF:-1 tvg-id="CBSNews247.us@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA370000104_20261104T180445SQUARE.png" group-title="News",CBS News 24/7
+#EXTINF:-1 tvg-id="CBSNews247.us@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA370000104_20261104T180445SQUARE.png" group-title="NEWSWORLD",CBS News 24/7
 https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8
 
-#EXTINF:-1 tvg-id="NBCNewsNOW.us@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2200014DK_20261104T180518SQUARE.png" group-title="News",NBC News NOW
+#EXTINF:-1 tvg-id="NBCNewsNOW.us@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2200014DK_20261104T180518SQUARE.png" group-title="NEWSWORLD",NBC News NOW
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
 
-#EXTINF:-1 tvg-id="ScrippsNews.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/fe7112f2-d9df-4e7e-9ee7-ef4eb746c513/SN_Logo_Primary_1500x1000_color_white.png" group-title="News",Scripps News
+#EXTINF:-1 tvg-id="ScrippsNews.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/fe7112f2-d9df-4e7e-9ee7-ef4eb746c513/SN_Logo_Primary_1500x1000_color_white.png" group-title="NEWSWORLD",Scripps News
 https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8
 
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-60df3e18541143002f3b8607" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1500001GD_20250325T020255SQUARE.png" group-title="News",USA TODAY
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-60df3e18541143002f3b8607" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1500001GD_20250325T020255SQUARE.png" group-title="NEWSWORLD",USA TODAY
 https://amg00457-amg00457c1-stirr-us-8143.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Newsmax.TV.HD.us2" tvg-logo="https://dtil.tmsimg.com/assets/s97163_ll_h15_ab.png?w=360&h=270" group-title="News",Newsmax TV
+#EXTINF:-1 tvg-id="Newsmax.TV.HD.us2" tvg-logo="https://dtil.tmsimg.com/assets/s97163_ll_h15_ab.png?w=360&h=270" group-title="NEWSWORLD",Newsmax TV
 https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
 
-#EXTINF:-1 tvg-id="Newsmax2.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f3f74374-7cf6-4fdc-8056-7ef9e8eb989b/N2_logo_color.png" group-title="News",Newsmax 2
+#EXTINF:-1 tvg-id="Newsmax2.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f3f74374-7cf6-4fdc-8056-7ef9e8eb989b/N2_logo_color.png" group-title="NEWSWORLD",Newsmax 2
 https://nmxdistro.akamaized.net/hls/live/529965/Live_1/index.m3u8
 
-#EXTINF:-1 tvg-id="One.America.News.Network.HD.us2" tvg-logo="https://dtil.tmsimg.com/assets/s83953_ll_h9_aa.png?w=360&h=270" group-title="News",One America News (OAN)
+#EXTINF:-1 tvg-id="One.America.News.Network.HD.us2" tvg-logo="https://dtil.tmsimg.com/assets/s83953_ll_h9_aa.png?w=360&h=270" group-title="NEWSWORLD",One America News (OAN)
 https://oneamericanews-roku-us.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="LiveNOWfromFOX.us@SD" tvg-logo="https://images.pluto.tv/channels/63d025db4e83e700086eaa96/colorLogoPNG.png" group-title="News",LiveNOW from FOX
+#EXTINF:-1 tvg-id="LiveNOWfromFOX.us@SD" tvg-logo="https://images.pluto.tv/channels/63d025db4e83e700086eaa96/colorLogoPNG.png" group-title="NEWSWORLD",LiveNOW from FOX
 https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
 
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-678fe7959407a53556d3e8eb" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d5065d4c-eb84-4fd6-862f-655ff5ca01cd/france24fastenglish_logo_dark_-_David_COURET.png" group-title="News",France 24 English
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-678fe7959407a53556d3e8eb" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d5065d4c-eb84-4fd6-862f-655ff5ca01cd/france24fastenglish_logo_dark_-_David_COURET.png" group-title="NEWSWORLD",France 24 English
 https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
 
-#EXTINF:-1 tvg-id="CNN.us@SD" tvg-logo="https://dtil.tmsimg.com/assets/s58646_ll_h15_ac.png?w=360&h=270" group-title="News",CNN
+#EXTINF:-1 tvg-id="CNN.us@SD" tvg-logo="https://dtil.tmsimg.com/assets/s58646_ll_h15_ac.png?w=360&h=270" group-title="NEWSWORLD",CNN
 https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 
-#EXTINF:-1 tvg-id="HLN.us@SD" tvg-logo="https://dtil.tmsimg.com/assets/s64549_ll_h15_ac.png?w=360&h=270" group-title="News",HLN
+#EXTINF:-1 tvg-id="HLN.us@SD" tvg-logo="https://dtil.tmsimg.com/assets/s64549_ll_h15_ac.png?w=360&h=270" group-title="NEWSWORLD",HLN
 http://edge02.cdn.omxx.net/live/en/us/unit/hln/index.m3u8
 
-#EXTINF:-1 tvg-id="CourtTV.us@SD" tvg-logo="https://dtil.tmsimg.com/assets/s111043_ll_h15_aa.png?w=360&h=270" group-title="News",Court TV
+#EXTINF:-1 tvg-id="CourtTV.us@SD" tvg-logo="https://dtil.tmsimg.com/assets/s111043_ll_h15_aa.png?w=360&h=270" group-title="NEWSWORLD",Court TV
 https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8
 
-#EXTINF:-1 tvg-id="Telemundo.Satellite.Feed.Pacific.us2" tvg-logo="https://dtil.tmsimg.com/assets/s10239_ll_h15_aa.png?w=360&h=270" group-title="News",Telemundo West
+#EXTINF:-1 tvg-id="Telemundo.Satellite.Feed.Pacific.us2" tvg-logo="https://dtil.tmsimg.com/assets/s10239_ll_h15_aa.png?w=360&h=270" group-title="NEWSWORLD",Telemundo West
 https://content.uplynk.com/channel/b6a96ed39d694ae1b738faa98cf7dd3f.m3u8?delay=10800
 
-#EXTINF:-1 tvg-id="141ee5cd661897880f825e9fe8062b5e" tvg-logo="https://dtil.tmsimg.com/assets/s12468_ll_h15_aa.png?w=360&h=270" group-title="News",Telemundo Puerto Rico (WKAQ)
+#EXTINF:-1 tvg-id="141ee5cd661897880f825e9fe8062b5e" tvg-logo="https://dtil.tmsimg.com/assets/s12468_ll_h15_aa.png?w=360&h=270" group-title="NEWSWORLD",Telemundo Puerto Rico (WKAQ)
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
 
 #EXTINF:-1 tvg-id="BloombergTV.us@US" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6cdd3f62-4cd0-47a2-b57c-f15ff4318463/bloomtv_white_rdx.png" group-title="Business",Bloomberg TV US
