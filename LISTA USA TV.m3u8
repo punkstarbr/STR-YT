@@ -1,93 +1,83 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-#EXTINF:-1 tvg-id="I603.10188.schedulesdirect.org" tvg-name="Classic Arts Showcase" group-title="Entertainment",Classic Arts Showcase
+#EXTINF:-1 tvg-name="Classic Arts Showcase" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/45/Classic_Arts_Showcase.png/revision/latest?cb=20201111194835" group-title="Entertainment",Classic Arts Showcase
 https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
-#EXTINF:-1 tvg-id="I247.11867.schedulesdirect.org" tvg-name="TBS East" group-title="Entertainment",TBS East
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="TBS East" tvg-logo="https://dtil.tmsimg.com/assets/s58515_ll_h15_ac.png?w=360&h=270" group-title="Entertainment",TBS East
 https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="I104.34240.schedulesdirect.org" tvg-name="TBS West" group-title="Entertainment",TBS West
+#EXTINF:-1 tvg-id="TBS.HD.(Pacific).us2" tvg-name="TBS West" tvg-logo="https://dtil.tmsimg.com/assets/s58515_ll_h15_ac.png?w=360&h=270" group-title="Entertainment",TBS West
 https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="I256.64312.schedulesdirect.org" tvg-name="TCM US" group-title="Entertainment",TCM US
+#EXTINF:-1 tvg-id="Turner.Classic.Movies.HD.us2" tvg-name="TCM US" tvg-logo="https://dtil.tmsimg.com/assets/s64312_ll_h15_ab.png?w=360&h=270" group-title="Entertainment",TCM US
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 tvg-id="turnerclassicmovies.us" tvg-name="TCM West" group-title="Entertainment",TCM West
+#EXTINF:-1 tvg-id="Turner.Classic.Movies.HD.us2" tvg-name="TCM West" tvg-logo="https://dtil.tmsimg.com/assets/s64312_ll_h15_ab.png?w=360&h=270" group-title="Entertainment",TCM West
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 tvg-id="I245.11164.schedulesdirect.org" tvg-name="TNT" group-title="Entertainment",TNT
+#EXTINF:-1 tvg-id="TNT.HD.us2" tvg-name="TNT" tvg-logo="https://dtil.tmsimg.com/assets/s42642_ll_h15_ac.png?w=360&h=270" group-title="Entertainment",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="I652.91993.schedulesdirect.org" tvg-name="TNT West" group-title="Entertainment",TNT West
+#EXTINF:-1 tvg-id="TNT.HD.(Pacific).us2" tvg-name="TNT West" tvg-logo="https://dtil.tmsimg.com/assets/s42642_ll_h15_ac.png?w=360&h=270" group-title="Entertainment",TNT West
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="I246.64490.schedulesdirect.org" tvg-name="Tru TV East" tvg-logo="https://www.eir.ie/opencms/export/sites/default/.galleries/eircom/tv-logos/tru-tv.png" group-title="Entertainment",Tru TV East
+#EXTINF:-1 tvg-id="truTV.HD.us2" tvg-name="truTV East" tvg-logo="https://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&h=270" group-title="Entertainment",truTV East
 https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="I74.24569.schedulesdirect.org" tvg-name="Tru TV West" tvg-logo="https://www.eir.ie/opencms/export/sites/default/.galleries/eircom/tv-logos/tru-tv.png" group-title="Entertainment",Tru TV West
+#EXTINF:-1 tvg-id="truTV.HD.(Pacific).us2" tvg-name="truTV West" tvg-logo="https://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&h=270" group-title="Entertainment",truTV West
 https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="Backstage.us" tvg-name="Backstage" tvg-logo="https://images.pluto.tv/channels/5e1f7da4bc7d740009831259/colorLogoPNG.png" group-title="Entertainment",Backstage
+#EXTINF:-1 tvg-id="plex.tv.Complex.TV.plex" tvg-name="Complex" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e8/Complex_%28new_logo%29.png" group-title="Entertainment",Complex
 https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8
-#EXTINF:-1 tvg-id="I10.1.20493.zap2it.com" tvg-name="ABC News" group-title="News" tvg-logo="https://dtil.tmsimg.com/assets/s113380_ll_h15_ab.png?w=360&h=270",ABC News
-https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8
-#EXTINF:-1 tvg-id="I117.83285.schedulesdirect.org" tvg-name="BBC News" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89542_dark_360w_270h.png" group-title="News",BBC News
+#EXTINF:-1 tvg-id="PBS.Stream.us2" tvg-name="PBS" tvg-logo="https://dtil.tmsimg.com/assets/s112898_ll_h15_aa.png?w=360&h=270" group-title="Entertainment",PBS
+https://pbs.lls.cdn.pbs.org/est/index.m3u8
+#EXTINF:-1 tvg-id="ABC.News.Live.us2" tvg-name="ABC News Live" tvg-logo="https://dtil.tmsimg.com/assets/s113380_ll_h15_ab.png?w=360&h=270" group-title="News",ABC News Live
+https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
+#EXTINF:-1 tvg-id="BBC.NEWS.HD.uk" tvg-name="BBC News" tvg-logo="https://dtil.tmsimg.com/assets/s89542_ll_h15_aa.png?w=360&h=270" group-title="News",BBC News
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
-#EXTINF:-1 tvg-id="I353.14755.schedulesdirect.org" tvg-name="Bloomberg TV" group-title="News" tvg-logo="https://dtil.tmsimg.com/assets/s14755_ll_h15_ab.png?w=360&h=270",Bloomberg TV
+#EXTINF:-1 tvg-id="Bloomberg.HD.us2" tvg-name="Bloomberg TV (US)" tvg-logo="https://dtil.tmsimg.com/assets/s14755_ll_h15_ab.png?w=360&h=270" group-title="News",Bloomberg TV (US)
 https://bloomberg.com/media-manifest/streams/us.m3u8
-#EXTINF:-1 tvg-id="BloombergTVLiveEvent.us" tvg-name="Bloomberg TV" group-title="News" tvg-logo="https://dtil.tmsimg.com/assets/s14755_ll_h15_ab.png?w=360&h=270",Bloomberg TV
+#EXTINF:-1 tvg-id="Bloomberg.HD.uk" tvg-name="Bloomberg TV (Europe)" tvg-logo="https://dtil.tmsimg.com/assets/s14755_ll_h15_ab.png?w=360&h=270" group-title="News",Bloomberg TV (Europe)
 https://bloomberg.com/media-manifest/streams/eu.m3u8
-#EXTINF:-1 tvg-id="6231ec93779a9d00079ba8e2" tvg-name="CBSN" group-title="News",CBSN
+#EXTINF:-1 tvg-id="CBS.News.National.Stream.us2" tvg-name="CBS News 24/7" tvg-logo="https://dtil.tmsimg.com/assets/s104846_ll_h15_ad.png?w=360&h=270" group-title="News",CBS News 24/7
 https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
-#EXTINF:-1 tvg-id="I272.79318.schedulesdirect.org" tvg-name="Deutsche Welle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/DW_(TV)_Logo_2012.png" group-title="News",Deutsche Welle
+#EXTINF:-1 tvg-id="Scripps.News.us2" tvg-name="Scripps News" tvg-logo="https://dtil.tmsimg.com/assets/s96827_ll_h15_ad.png?w=360&h=270" group-title="News",Scripps News
+https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8
+#EXTINF:-1 tvg-id="DW.Englisch.ch" tvg-name="DW English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/DW_(TV)_Logo_2012.png" group-title="News",DW English
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
-#EXTINF:-1 tvg-id="FreeSpeechTV.us" tvg-name="Free Speech TV" group-title="News" tvg-logo="https://dtil.tmsimg.com/assets/s16220_ll_h9_aa.png?w=360&h=270",Free Speech TV
+#EXTINF:-1 tvg-id="Free.Speech.TV.us2" tvg-name="Free Speech TV" tvg-logo="https://dtil.tmsimg.com/assets/s16220_ll_h9_aa.png?w=360&h=270" group-title="News",Free Speech TV
 https://na.linear.zype.com/f2f02a72-71d0-45f3-829f-4ae51f721102/86ef0177-697d-41c4-be57-c4d1a2b83cad-hls4/live.m3u8
-#EXTINF:-1 tvg-id="I506.118853.schedulesdirect.org" tvg-name="GB News" group-title="News",GB News
+#EXTINF:-1 tvg-id="GB.News.HD.uk" tvg-name="GB News" tvg-logo="https://static.epg.best/gb/GBNews.png" group-title="News",GB News
 https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
-#EXTINF:-1 tvg-id="I47.10145.schedulesdirect.org" tvg-name="Headline News" tvg-logo="https://cdn.cnn.com/cnnnext/dam/assets/170504153446-hln-logo-card-may-2017-large-169.jpg" group-title="News",Headline News
-https://turnerlive.warnermediacdn.com/hls/live/586496/cnngo/hln/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="NewsmaxTV" tvg-name="NewsmaxTV" group-title="News" tvg-logo="https://dtil.tmsimg.com/assets/s97163_ll_h15_ab.png?w=360&h=270",NewsmaxTV
+#EXTINF:-1 tvg-id="Newsmax.TV.HD.us2" tvg-name="Newsmax TV" tvg-logo="https://dtil.tmsimg.com/assets/s97163_ll_h15_ab.png?w=360&h=270" group-title="News",Newsmax TV
 https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
-#EXTINF:-1 tvg-id="55b179af994403942f3061d6" tvg-name="Newsmax2" group-title="News",Newsmax2
+#EXTINF:-1 tvg-id="plex.tv.Newsmax2.plex" tvg-name="Newsmax2" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f3f74374-7cf6-4fdc-8056-7ef9e8eb989b/N2_logo_color.png" group-title="News",Newsmax2
 https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-#EXTINF:-1 tvg-id="oneamericanews.us" tvg-name="One America News Network" tvg-logo="https://dtil.tmsimg.com/assets/s83953_ll_h9_aa.png?w=360&h=270" group-title="News",One America News Network
+#EXTINF:-1 tvg-id="One.America.News.Network.HD.us2" tvg-name="One America News Network" tvg-logo="https://dtil.tmsimg.com/assets/s83953_ll_h9_aa.png?w=360&h=270" group-title="News",One America News Network
 https://oneamericanews-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="5e1f7da4bc7d740009831259" tvg-name="America's Voice News" tvg-logo="https://images.pluto.tv/channels/5e1f7da4bc7d740009831259/colorLogoPNG.png" group-title="News",America's Voice News
+#EXTINF:-1 tvg-id="Real.Americas.Voice.us2" tvg-name="Real America's Voice" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s117378_h15_aa.png" group-title="News",Real America's Voice
 https://d2jiqiw4g5lj5k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/AmericasVoiceChannel-prod/AVSamsung/AVSamsung.m3u8
-#EXTINF:-1 tvg-id="I501.1564.tvguide.co.uk" tvg-name="SKY News" tvg-logo="https://static.epg.best/gb/SkyNews.uk.png" group-title="News",SKY News
-https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
-#EXTINF:-1 tvg-id="I347.114934.schedulesdirect.org" tvg-name="The First" tvg-logo="https://tf-a1.freetls.fastly.net/static/images/header-logo2.png" group-title="News",The First
+#EXTINF:-1 tvg-id="The.First.us2" tvg-name="The First" tvg-logo="https://tf-a1.freetls.fastly.net/static/images/header-logo2.png" group-title="News",The First
 https://redseat-thefirst-localnow.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="cgtn.us" tvg-name="CGTN" group-title="News",CGTN
-https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
-#EXTINF:-1 tvg-id="trtworld.us" tvg-name="TRT World" group-title="News",TRT World
+#EXTINF:-1 tvg-id="CGTN.English.cz" tvg-name="CGTN" tvg-logo="https://services.sg101.prd.sctv.ch/content/images/tv/channel/902e8cec-3913-4e64-9071-c6b880a5b840_W90.png" group-title="News",CGTN
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
+#EXTINF:-1 tvg-id="TRT.World.HD.uk" tvg-name="TRT World" tvg-logo="https://static.epg.best/tr/TRTWorld.tr.png" group-title="News",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="rt.us" tvg-name="RT" group-title="News",RT
+#EXTINF:-1 tvg-id="Russia.Today.cz" tvg-name="RT" tvg-logo="https://dtil.tmsimg.com/assets/s142401_ld_h15_aa.png?lock=720x540" group-title="News",RT
 https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
-#EXTINF:-1 tvg-name="ESPN 8" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN8_The_Ocho_ESPN_Organization_Logo.svg/330px-ESPN8_The_Ocho_ESPN_Organization_Logo.svg.png" group-title="Sports",ESPN 8
+#EXTINF:-1 tvg-id="France.24.English.ch" tvg-name="France 24 English" tvg-logo="https://services.sg101.prd.sctv.ch/content/images/tv/channel/2d852797-bf91-8010-7048-bdbaa361d045_W90.png" group-title="News",France 24 English
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="NHK.World.TV.us2" tvg-name="NHK World-Japan" tvg-logo="https://dtil.tmsimg.com/assets/s59155_ll_h15_aa.png?w=360&h=270" group-title="News",NHK World-Japan
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-id="ESPN8.The.Ocho.us2" tvg-name="ESPN8 The Ocho" tvg-logo="https://dtil.tmsimg.com/assets/s161567_ll_h15_aa.png?w=360&h=270" group-title="Sports",ESPN8 The Ocho
 https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
-#EXTINF:-1 tvg-id="I317.60222.schedulesdirect.org" tvg-name="QVC" group-title="Shopping",QVC
+#EXTINF:-1 tvg-id="QVC.HD.us2" tvg-name="QVC" tvg-logo="https://static.epg.best/us/QVC.us.png" group-title="Shopping",QVC
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8
-#EXTINF:-1 tvg-id="QVC2.us" tvg-name="QVC 2" group-title="Shopping" tvg-logo="https://dtil.tmsimg.com/assets/s82682_ll_h15_ad.png?w=360&h=270",QVC 2
+#EXTINF:-1 tvg-id="QVC2.us2" tvg-name="QVC2" tvg-logo="https://dtil.tmsimg.com/assets/s82682_ll_h15_ad.png?w=360&h=270" group-title="Shopping",QVC2
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
-#EXTINF:-1 tvg-id="QVC3.us" tvg-name="QVC 3" group-title="Shopping",QVC 3
+#EXTINF:-1 tvg-id="QVC3.us2" tvg-name="QVC3" tvg-logo="https://dtil.tmsimg.com/assets/s101260_ll_h15_ab.png?w=360&h=270" group-title="Shopping",QVC3
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
-#EXTINF:-1 tvg-name="QVC Everyday Refresh" group-title="Shopping",QVC Everyday Refresh
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc6us/master.m3u8
-#EXTINF:-1 tvg-name="QVC Kitchen" group-title="Shopping",QVC Kitchen
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1uscln/master.m3u8
-#EXTINF:-1 tvg-name="QVC West" group-title="Shopping",QVC West
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1uswest/master.m3u8
-#EXTINF:-1 tvg-name="QVC Beauty" group-title="Shopping",QVC Beauty
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/master.m3u8
-#EXTINF:-1 tvg-name="QVC HD" group-title="Shopping",QVC HD
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8
-#EXTINF:-1 tvg-id="I240.62077.schedulesdirect.org" tvg-name="HSN" group-title="Shopping" tvg-logo="https://dtil.tmsimg.com/assets/s62077_ll_h15_ab.png?w=360&h=270",HSN
+#EXTINF:-1 tvg-id="HSN.Home.Shopping.Network.HD.us2" tvg-name="HSN" tvg-logo="https://dtil.tmsimg.com/assets/s62077_ll_h15_ab.png?w=360&h=270" group-title="Shopping",HSN
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8
-#EXTINF:-1 tvg-id="I310.10270.schedulesdirect.org" tvg-name="HSN 2" group-title="Shopping" tvg-logo="https://dtil.tmsimg.com/assets/s10270_ll_h15_ad.png?w=360&h=270",HSN 2
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
-#EXTINF:-1 tvg-name="HSN West" group-title="Shopping",HSN West
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8
-#EXTINF:-1 tvg-id="JewelryTV.us" tvg-name="Jewelry Television" group-title="Shopping" tvg-logo="https://dtil.tmsimg.com/assets/s16604_ll_h15_ab.png?w=360&h=270",Jewelry Television
+#EXTINF:-1 tvg-id="Jewelry.Television.us2" tvg-name="Jewelry Television" tvg-logo="https://dtil.tmsimg.com/assets/s16604_ll_h15_ab.png?w=360&h=270" group-title="Shopping",Jewelry Television
 https://content.jwplatform.com/live/broadcast/oe7UD7Ag.m3u8
-#EXTINF:-1 tvg-id="ShopLC.us" tvg-name="Shop LC" group-title="Shopping" tvg-logo="https://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270",Shop LC
+#EXTINF:-1 tvg-id="Shop.LC.us2" tvg-name="Shop LC" tvg-logo="https://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270" group-title="Shopping",Shop LC
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
-#EXTINF:-1 tvg-id="I598.15997.schedulesdirect.org" tvg-name="The Shopping Channel" group-title="Shopping",The Shopping Channel
+#EXTINF:-1 tvg-id="TSC.ca2" tvg-name="The Shopping Channel" tvg-logo="https://dtil.tmsimg.com/assets/s15997_ll_h15_ac.png?w=360&h=270" group-title="Shopping",The Shopping Channel
 https://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
-#EXTINF:-1 tvg-id="I361.91994.schedulesdirect.org" tvg-name="Acuweather Network" group-title="Weather" tvg-logo="https://dtil.tmsimg.com/assets/s91994_ll_h15_ab.png?w=360&h=270",Acuweather Network
+#EXTINF:-1 tvg-id="plex.tv.AccuWeather.NOW.plex" tvg-name="AccuWeather NOW" tvg-logo="https://dtil.tmsimg.com/assets/s91994_ll_h15_ab.png?w=360&h=270" group-title="Weather",AccuWeather NOW
 https://amg00684-accuweather-accuweather-rokuus-0endj.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="I362.11187.schedulesdirect.org" tvg-name="The Weather Channel" group-title="Weather" tvg-logo="https://dtil.tmsimg.com/assets/s58812_ll_h15_aa.png?w=360&h=270",The Weather Channel
+#EXTINF:-1 tvg-id="The.Weather.Channel.HD.us2" tvg-name="The Weather Channel" tvg-logo="https://dtil.tmsimg.com/assets/s58812_ll_h15_aa.png?w=360&h=270" group-title="Weather",The Weather Channel
 https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
-#EXTINF:-1 tvg-id="WeatherNation.HDTV.(WTHRN).us" tvg-name="WeatherNation" group-title="Weather" tvg-logo="https://dtil.tmsimg.com/assets/s72422_ll_h15_aa.png?w=360&h=270",WeatherNation
-https://cdn.igocast.com/channel6_hls/channel6_master.m3u8
+#EXTINF:-1 tvg-id="Weather.Nation.TV.HD.us2" tvg-name="WeatherNation" tvg-logo="https://dtil.tmsimg.com/assets/s72422_ll_h15_aa.png?w=360&h=270" group-title="Weather",WeatherNation
+https://aka-live1050.delivery.roku.com/90ba101a-eef0-4c48-b464-b5ef935b5dcb/t2-origin/out/v1/live.m3u8
