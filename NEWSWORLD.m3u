@@ -8,6 +8,42 @@
 #EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_GB.xml.gz,https://epg.pw/xmltv/epg_FR.xml.gz,https://epg.pw/xmltv/epg_BR.xml.gz,https://epg.pw/xmltv/epg_CN.xml.gz,https://epg.pw/xmltv/epg_SG.xml.gz,https://epg.pw/xmltv/epg_IN.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_RU.xml.gz"
 #EXTM3U x-tvg-url="https://iptv-epg.org/files/epg-br.xml.gz"
 
+#EXTINF:-1 tvg-id="ABCNewsLive.us@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC39000171G_20261104T180551SQUARE.png" group-title="NEWS WORLD",ABC News Live
+https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
+
+#EXTINF:-1 tvg-id="CBSNews247.us@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA370000104_20261104T180445SQUARE.png" group-title="NEWS WORLD",CBS News 24/7
+https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8
+
+#EXTINF:-1 tvg-id="NBCNewsNOW.us@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2200014DK_20261104T180518SQUARE.png" group-title="NEWS WORLD",NBC News NOW
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
+
+#EXTINF:-1 tvg-id="ScrippsNews.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/fe7112f2-d9df-4e7e-9ee7-ef4eb746c513/SN_Logo_Primary_1500x1000_color_white.png" group-title="NEWS WORLD",Scripps News
+https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8
+
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-60df3e18541143002f3b8607" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1500001GD_20250325T020255SQUARE.png" group-title="NEWS WORLD",USA TODAY
+https://amg00457-amg00457c1-stirr-us-8143.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Newsmax.TV.HD.us2" tvg-logo="https://dtil.tmsimg.com/assets/s97163_ll_h15_ab.png?w=360&h=270" group-title="NEWS WORLD",Newsmax TV
+https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
+
+#EXTINF:-1 tvg-id="Newsmax2.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f3f74374-7cf6-4fdc-8056-7ef9e8eb989b/N2_logo_color.png" group-title="NEWS WORLD",Newsmax 2
+https://nmxdistro.akamaized.net/hls/live/529965/Live_1/index.m3u8
+
+#EXTINF:-1 tvg-id="One.America.News.Network.HD.us2" tvg-logo="https://dtil.tmsimg.com/assets/s83953_ll_h9_aa.png?w=360&h=270" group-title="NEWS WORLD",One America News (OAN)
+https://oneamericanews-roku-us.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LiveNOWfromFOX.us@SD" tvg-logo="https://images.pluto.tv/channels/63d025db4e83e700086eaa96/colorLogoPNG.png" group-title="NEWS WORLD",LiveNOW from FOX
+https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
+
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-678fe7959407a53556d3e8eb" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d5065d4c-eb84-4fd6-862f-655ff5ca01cd/france24fastenglish_logo_dark_-_David_COURET.png" group-title="NEWS WORLD",France 24 English
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 tvg-id="CNN.us@SD" tvg-logo="https://dtil.tmsimg.com/assets/s58646_ll_h15_ac.png?w=360&h=270" group-title="NEWS WORLD",CNN
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="HLN.us@SD" tvg-logo="https://dtil.tmsimg.com/assets/s64549_ll_h15_ac.png?w=360&h=270" group-title="NEWS WORLD",HLN
+http://edge02.cdn.omxx.net/live/en/us/unit/hln/index.m3u8
+
 #EXTINF:-1 tvg-name="Presidencia USA" tvg-logo="https://raw.githubusercontent.com/punkstarbr/STR-YT/main/logos/whitehouse-live.png" group-title="NEWS WORLD",PRESIDENCIA USA
 https://d3r7ms2cd6ecbc.cloudfront.net/out/v1/302f9e67d0524c55a01f2aece2e77872/index.m3u8
 #EXTINF:-1 tvg-name="US Capitol Cam" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/330px-Capitol_Building_Full_View.jpg" group-title="NEWS WORLD",CAM CAPITOLIO EEUU
