@@ -1,148 +1,136 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/us.xml.gz"
+#EXTM3U url-tvg="https://epg.kanya.io/us/guide.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/ca.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/us.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PBS/all.xml.gz"
 
-#EXTINF:-1 group-title="NEWS WORLD" tvg-id="NBCWest.us" tvg-logo="https://creativecloud.adobe.com/content/dam/2017/8/evolution-of-nbc-logo/article-marquee.jpg",NBC 7 San Diego
-https://nbculocallive.akamaized.net/hls/live/2037098/sandiego/stream1/master.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive.us@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC39000171G_20261104T180551SQUARE.png" group-title="News",ABC News Live
+https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
 
-#EXTINF:-1 group-title="NEWS WORLD" tvg-id="Canal.Punto.2.Puerto.Rico.pt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Puerto_Rico_TV_logo.svg/1200px-Puerto_Rico_TV_logo.svg.png",Telemundo Puerto Rico (WKAQ) 2
-https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master.m3u8
-
-#EXTINF:-1 group-title="NEWS WORLD" tvg-id="Telemundo.(WKAQ).San.Juan,.PR.us" tvg-logo="https://media.telemundopr.com/2020/12/Telemundo-Puerto-Rico-Julio-2020.png?resize=850%2C478&quality=85&strip=all",Telemundo Puerto Rico (WKAQ)
-https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
-
-#EXTINF:-1 group-title="USA" tvg-id="PBS.(WKLE).Lexington-Richmond,.KY.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/PBS_logo_%282019%29.svg/1200px-PBS_logo_%282019%29.svg.png",PBS - Lexington
-https://2-fss-1.streamhoster.com/pl_134/amlst:200914-1282960/playlist.m3u8
-
-#EXTINF:-1 group-title="USA" tvg-id="PBS.(WMPT).Annapolis,.MD.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/PBS_logo_%282019%29.svg/1200px-PBS_logo_%282019%29.svg.png",PBS - Baltimore
-https://2-fss-2.streamhoster.com/pl_138/amlst:201814-1291584/playlist.m3u8
-
-#EXTINF:-1 group-title="USA" tvg-id="PBS.World.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/PBS_logo_%282019%29.svg/1200px-PBS_logo_%282019%29.svg.png",PBS World
-https://world.lls.pbs.org/index.m3u8
-
-#EXTINF:-1 group-title="USA" tvg-id="USBC3600013PC" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600013PC_20260421T133744SQUARE.png",PBS Kids
-https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-
-#EXTINF:-1 group-title="USA" tvg-id="Create.TV.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/PBS_logo_%282019%29.svg/1200px-PBS_logo_%282019%29.svg.png",PBS Create
-https://2-fss-1.streamhoster.com/pl_122/amlst:201814-2122456/playlist.m3u8
-
-#EXTINF:-1 group-title="USA" tvg-id="Weather.Network.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/The_Weather_Network_Logo.svg/1200px-The_Weather_Network_Logo.svg.png",The Weather Network
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01442-pelmorexcorp-theweathernetwork-lgca/playlist.m3u8
-
-#EXTINF:-1 group-title="USA" tvg-id="TelemundoKVEA.us" tvg-logo="https://raw.githubusercontent.com/punkstarbr/STR-YT/main/logos/telemundo.png",Telemundo West
-https://content.uplynk.com/channel/b6a96ed39d694ae1b738faa98cf7dd3f.m3u8?delay=10800
-
-#EXTINF:-1 group-title="USA" tvg-id="USAJ3400011A8" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bloomberg_logo_%28October_2023%29.svg/1200px-Bloomberg_logo_%28October_2023%29.svg.png",Bloomberg TV US Live Event (720p)
-https://www.bloomberg.com/media-manifest/streams/us-event.m3u8
-
-#EXTINF:-1 group-title="USA" tvg-id="USAJ3400011A8" tvg-logo="https://iptvx.one/picons/bloomberg.png",Bloomberg (EU) (HD ready)
-https://www.bloomberg.com/media-manifest/streams/eu.m3u8
-
-#EXTINF:-1 group-title="USA" tvg-id="USAJ3400011A8" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bloomberg_logo_%28October_2023%29.svg/1200px-Bloomberg_logo_%28October_2023%29.svg.png",Bloomberg TV US Politics Live Event (720p)
-https://www.bloomberg.com/media-manifest/streams/politics.m3u8
-
-#EXTINF:-1 group-title="Информационные" tvg-id="france24-en" tvg-logo="https://iptvx.one/picons/france24.png",France 24 English (HD ready)
-https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
-
-#EXTINF:-1 group-title="USA" tvg-id="USBD3000073N" tvg-logo="https://i.imgur.com/W0Jvi5o.png",Scripps News (HD ready)
-https://aegis-cloudfront-1.tubi.video/7e1c26b7-7975-4240-9a4f-480eaa8f3ea4/playlist.m3u8
-
-#EXTINF:-1 group-title="USA" tvg-id="USBB1500001GD" tvg-logo="https://i.imgur.com/37K0AZX.png",USA TODAY (HD ready)
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8
-
-#EXTINF:-1 group-title="USA" tvg-id="newsmax-us" tvg-logo="https://epg.iptvx.one/picons/newsmax-us.png",Newsmax TV (HD)
-https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
-
-#EXTINF:-1 group-title="ESTADOS UNIDOS" tvg-id="KMGH-TV.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ABC_logo_2023.svg/1200px-ABC_logo_2023.svg.png",ABC 7 Denver CO (KMGH) (720p)
-https://content.uplynk.com/channel/64ca339f04964a5e961c3207a7771bf1.m3u8
-
-#EXTINF:-1 group-title="ESTADOS UNIDOS" tvg-id="USBA300035FV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300035FV_20250410T184712SQUARE.png",Circle (1080p)
-https://circle-roku.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="ESTADOS UNIDOS" tvg-id="USBD700003L7" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700003L7_20260421T133804SQUARE.png",Fox Weather (720p)
-https://247wlive.foxweather.com/stream/index.m3u8
-
-#EXTINF:-1 group-title="ESTADOS UNIDOS" tvg-id="OAN.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/OAN_logo.svg/1200px-OAN_logo.svg.png",OAN (1080p)
-http://oneamericanews-roku-us.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="ESTADOS UNIDOS" tvg-id="NASA.TV.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/1200px-NASA_logo.svg.png",NASA TV Public (720p)
-https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
-
-#EXTINF:-1 group-title="ESTADOS UNIDOS" tvg-id="USBD1200021JM" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200021JM_20260421T133807SQUARE.png",Shout! Factory TV (1080p)
-https://d1s1wrpgemt9re.cloudfront.net/Shout_TV.m3u8
-
-#EXTINF:-1 group-title="ESTADOS UNIDOS" tvg-id="TD.Ameritrade.Network.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/TD_Ameritrade_logo_2019.svg/1200px-TD_Ameritrade_logo_2019.svg.png",TD Ameritrade Network (1080p)
-https://content.uplynk.com/channel/f9aafa1f132e40af9b9e7238bc18d128.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="CartoonNetwork.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/2560px-Adult_Swim_2003_logo.svg.png",Adult Swim East
-https://raw.githubusercontent.com/InsolenceWillow/insolencetvgo/main/streams/aseast.us.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="CartoonNetworkPacific.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/2560px-Adult_Swim_2003_logo.svg.png",Adult Swim West
-https://raw.githubusercontent.com/InsolenceWillow/insolencetvgo/main/streams/aswest.us.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="CNN.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/800px-CNN.svg.png",CNN (Adaptive)
-https://tvsen6.aynaott.com/cnn/index.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="USBA34000049Z" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bf/Court_TV_2019.png",Court TV East
-https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="HLN.us" tvg-logo="https://raw.githubusercontent.com/punkstarbr/STR-YT/main/logos/hln.png",HLN (Adaptive)
-https://raw.githubusercontent.com/InsolenceWillow/insolencetvgo/main/streams/hln.us.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="HSNPacific.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/HSN_logo.svg/1200px-HSN_logo.svg.png",HSN West
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="HSN.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/HSN_logo.svg/1200px-HSN_logo.svg.png",HSN East
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="HSN2.us" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/11/HSN2_2018.svg/revision/latest?cb=20221114163129",HSN 2
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="JewelryTV.us" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/50/Jewelry_television_logo.png",Jewelry TV
-https://cdn.igocast.com/channel12_hls/channel12_master.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="USBA300028QU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Newsmax_logo.svg/2560px-Newsmax_logo.svg.png",Newsmax 2
-https://nmxdistro.akamaized.net/hls/live/529965/Live_1/index.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="QVC.us" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/48/QVC.svg/revision/latest/scale-to-width-down/250?cb=20190429184243",QVC East
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="QVCPacific.us" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/48/QVC.svg/revision/latest/scale-to-width-down/250?cb=20190429184243",QVC West
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1uswest/master.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="QVC2.us" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/QVC2_%282017%29.svg/revision/latest?cb=20210225125729",QVC2
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="QVC3.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/QVC_Logo.svg/615px-QVC_Logo.svg.png",QVC3
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="TBS.us" tvg-logo="https://raw.githubusercontent.com/punkstarbr/STR-YT/main/logos/tbs.png",TBS East (Adaptive)
-https://raw.githubusercontent.com/InsolenceWillow/insolencetvgo/main/streams/tbseast.us.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="TBSPacific.us" tvg-logo="https://raw.githubusercontent.com/punkstarbr/STR-YT/main/logos/tbs.png",TBS West (Adaptive)
-https://raw.githubusercontent.com/InsolenceWillow/insolencetvgo/main/streams/tbswest.us.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="TCM.us" tvg-logo="https://static.tcm.com/2025-11/legacy-tcm-logo.png",TCM (Turner Classic Movies) East (Adaptive)
-https://raw.githubusercontent.com/InsolenceWillow/insolencetvgo/main/streams/tcmeast.us.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="TCMPacific.us" tvg-logo="https://static.tcm.com/2025-11/legacy-tcm-logo.png",TCM (Turner Classic Movies) West
-https://raw.githubusercontent.com/InsolenceWillow/insolencetvgo/main/streams/tcmwest.us.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="TNT.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/TNT_%28TV_Channel%29.svg/1200px-TNT_%28TV_Channel%29.svg.png",TNT East (Adaptive)
-https://raw.githubusercontent.com/InsolenceWillow/insolencetvgo/main/streams/tnteast.us.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="TNTPacific.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/TNT_%28TV_Channel%29.svg/1200px-TNT_%28TV_Channel%29.svg.png",TNT West (Adaptive)
-https://raw.githubusercontent.com/InsolenceWillow/insolencetvgo/main/streams/tntwest.us.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="TraceUrban.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9a/Traceurban2022.png",Trace Urban
-https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="truTV.us" tvg-logo="https://www.effectv.com/wp-content/uploads/2021/10/truTV-White-Small.png.webp",truTV East (Adaptive)
-https://raw.githubusercontent.com/InsolenceWillow/insolencetvgo/main/streams/trutveast.us.m3u8
-
-#EXTINF:-1 group-title="Live Channels" tvg-id="truTVPacific.us" tvg-logo="https://www.effectv.com/wp-content/uploads/2021/10/truTV-White-Small.png.webp",truTV West
-https://raw.githubusercontent.com/InsolenceWillow/insolencetvgo/main/streams/trutvwest.us.m3u8
-
-#EXTINF:-1 group-title="NEWS WORLD" tvg-id="USBA370000104" tvg-logo="https://www.cbsnews.com/fly/bundles/cbsnewscore/icons/icon-512x512.png",CBS News 24/7
+#EXTINF:-1 tvg-id="CBSNews247.us@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA370000104_20261104T180445SQUARE.png" group-title="News",CBS News 24/7
 https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8
 
-#EXTINF:-1 group-title="NEWS WORLD" tvg-id="USBB2200014DK" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2200014DK_20250410T184758SQUARE.png",NBC News NOW (HD)
+#EXTINF:-1 tvg-id="NBCNewsNOW.us@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2200014DK_20261104T180518SQUARE.png" group-title="News",NBC News NOW
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
+
+#EXTINF:-1 tvg-id="ScrippsNews.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/fe7112f2-d9df-4e7e-9ee7-ef4eb746c513/SN_Logo_Primary_1500x1000_color_white.png" group-title="News",Scripps News
+https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8
+
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-60df3e18541143002f3b8607" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1500001GD_20250325T020255SQUARE.png" group-title="News",USA TODAY
+https://amg00457-amg00457c1-stirr-us-8143.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Newsmax.TV.HD.us2" tvg-logo="https://dtil.tmsimg.com/assets/s97163_ll_h15_ab.png?w=360&h=270" group-title="News",Newsmax TV
+https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
+
+#EXTINF:-1 tvg-id="Newsmax2.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f3f74374-7cf6-4fdc-8056-7ef9e8eb989b/N2_logo_color.png" group-title="News",Newsmax 2
+https://nmxdistro.akamaized.net/hls/live/529965/Live_1/index.m3u8
+
+#EXTINF:-1 tvg-id="One.America.News.Network.HD.us2" tvg-logo="https://dtil.tmsimg.com/assets/s83953_ll_h9_aa.png?w=360&h=270" group-title="News",One America News (OAN)
+https://oneamericanews-roku-us.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LiveNOWfromFOX.us@SD" tvg-logo="https://images.pluto.tv/channels/63d025db4e83e700086eaa96/colorLogoPNG.png" group-title="News",LiveNOW from FOX
+https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
+
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-678fe7959407a53556d3e8eb" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d5065d4c-eb84-4fd6-862f-655ff5ca01cd/france24fastenglish_logo_dark_-_David_COURET.png" group-title="News",France 24 English
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 tvg-id="CNN.us@SD" tvg-logo="https://dtil.tmsimg.com/assets/s58646_ll_h15_ac.png?w=360&h=270" group-title="News",CNN
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="HLN.us@SD" tvg-logo="https://dtil.tmsimg.com/assets/s64549_ll_h15_ac.png?w=360&h=270" group-title="News",HLN
+http://edge02.cdn.omxx.net/live/en/us/unit/hln/index.m3u8
+
+#EXTINF:-1 tvg-id="CourtTV.us@SD" tvg-logo="https://dtil.tmsimg.com/assets/s111043_ll_h15_aa.png?w=360&h=270" group-title="News",Court TV
+https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8
+
+#EXTINF:-1 tvg-id="Telemundo.Satellite.Feed.Pacific.us2" tvg-logo="https://dtil.tmsimg.com/assets/s10239_ll_h15_aa.png?w=360&h=270" group-title="News",Telemundo West
+https://content.uplynk.com/channel/b6a96ed39d694ae1b738faa98cf7dd3f.m3u8?delay=10800
+
+#EXTINF:-1 tvg-id="141ee5cd661897880f825e9fe8062b5e" tvg-logo="https://dtil.tmsimg.com/assets/s12468_ll_h15_aa.png?w=360&h=270" group-title="News",Telemundo Puerto Rico (WKAQ)
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
+
+#EXTINF:-1 tvg-id="BloombergTV.us@US" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6cdd3f62-4cd0-47a2-b57c-f15ff4318463/bloomtv_white_rdx.png" group-title="Business",Bloomberg TV US
+https://www.bloomberg.com/media-manifest/streams/us.m3u8
+
+#EXTINF:-1 tvg-id="Bloomberg.HD.us2" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6cdd3f62-4cd0-47a2-b57c-f15ff4318463/bloomtv_white_rdx.png" group-title="Business",Bloomberg TV Europe
+https://www.bloomberg.com/media-manifest/streams/eu.m3u8
+
+#EXTINF:-1 tvg-id="BloombergOriginals.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/917a3927-bed5-4e71-867d-64a5bd7b2c64/BBOriginals_2023_Plex_Stacked_WHTrdx.png" group-title="Business",Bloomberg Originals
+https://www.bloomberg.com/media-manifest/streams/qt.m3u8
+
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/95eN8iq0GMcy3ujJlA4q8ZVvGayiDMxIYOyGAmC4KfqLe5_cC248mn9Ax0YoReV14wCXRUgc8Q=s900-c-k-c0x00ffffff-no-rj" group-title="Business",Schwab Network
+https://content.uplynk.com/channel/f9aafa1f132e40af9b9e7238bc18d128.m3u8
+
+#EXTINF:-1 tvg-id="FoxWeather.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e29b4344-3b1d-4fb1-b00d-5f0204466380/PLEX_1500X1000_LOGO_LIGHT.png" group-title="Weather",Fox Weather
+https://247wlive.foxweather.com/stream/index.m3u8
+
+#EXTINF:-1 tvg-id="63da370e2e477400081cf8b6" tvg-logo="https://images.pluto.tv/channels/63da370e2e477400081cf8b6/colorLogoPNG_1785353627634.png" group-title="Weather",The Weather Network
+https://jmp2.uk/plu-63da370e2e477400081cf8b6.m3u8
+
+#EXTINF:-1 tvg-id="PBS.us@East" tvg-logo="https://www.pbs.org/favicons/favicon-180x180.png" group-title="PBS",PBS National
+https://pbs.lls.cdn.pbs.org/est/index.m3u8
+
+#EXTINF:-1 tvg-id="WMPB" tvg-logo="https://dtil.tmsimg.com/assets/s32356_ll_h15_ac.png?w=360&h=270" group-title="PBS",PBS Baltimore (WMPB)
+https://2-fss-2.streamhoster.com/pl_138/amlst:201814-1291584/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WORLD.Channel.us2" tvg-logo="https://dtil.tmsimg.com/assets/s56725_ll_h15_ab.png?w=360&h=270" group-title="PBS",PBS World
+https://world.lls.pbs.org/index.m3u8
+
+#EXTINF:-1 tvg-id="Create.us2" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s48990_h15_aa.png" group-title="PBS",PBS Create
+https://create.lls.pbs.org/index.m3u8
+
+#EXTINF:-1 tvg-id="PBS.KIDS.HD.us2" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600013PC_20260421T142214SQUARE.png" group-title="Kids",PBS Kids
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwim.com.Cartoon.Network.us2" tvg-logo="https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg" group-title="Entertainment",Adult Swim East
+https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
+
+#EXTINF:-1 tvg-id="Cartoon.Network.(Pacific).us2" tvg-logo="https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg" group-title="Entertainment",Adult Swim West
+https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us@East" tvg-logo="https://dtil.tmsimg.com/assets/s58515_ll_h15_ac.png?w=360&h=270" group-title="Entertainment",TBS East
+https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.HD.(Pacific).us2" tvg-logo="https://dtil.tmsimg.com/assets/s58515_ll_h15_ac.png?w=360&h=270" group-title="Entertainment",TBS West
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="TCM.us@East" tvg-logo="https://dtil.tmsimg.com/assets/s64312_ll_h15_aa.png?w=360&h=270" group-title="Entertainment",TCM East
+https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
+
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s64312_ll_h15_aa.png?w=360&h=270" group-title="Entertainment",TCM West
+https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.us@East" tvg-logo="https://dtil.tmsimg.com/assets/s42642_ll_h15_ab.png?w=360&h=270" group-title="Entertainment",TNT East
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.HD.(Pacific).us2" tvg-logo="https://dtil.tmsimg.com/assets/s42642_ll_h15_ab.png?w=360&h=270" group-title="Entertainment",TNT West
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="truTV.us@East" tvg-logo="https://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&h=270" group-title="Entertainment",truTV East
+https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="truTV.HD.(Pacific).us2" tvg-logo="https://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&h=270" group-title="Entertainment",truTV West
+https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6995ed8173f56d61dc078f0d" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4fadb20f-3e38-4fde-aa12-c3b76404a885/porchlight_WHT_1500x1000.png" group-title="Entertainment",Porchlight
+https://circle-roku.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="60d4edd6b2fdec002c141127" tvg-logo="https://provider-static.plex.tv/epg/cms/production/390674f3-43ef-4f52-95f9-0fdabd9b0269/S_TV_Logo_DARKRDX_2023__1_.png" group-title="Entertainment",Shout! TV
+https://d1s1wrpgemt9re.cloudfront.net/Shout_TV.m3u8
+
+#EXTINF:-1 tvg-id="TraceUrban.fr@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d6fba6a2-2650-487f-ab1b-1eb034bd11c7/trace_urban_light_-_Nathan_BECKER.png" group-title="Entertainment",Trace Urban
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HSN.us@East" tvg-logo="https://dtil.tmsimg.com/assets/s62077_ll_h15_ab.png?w=360&h=270" group-title="Shopping",HSN East
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8
+
+#EXTINF:-1 tvg-id="HSN2.us2" tvg-logo="https://dtil.tmsimg.com/assets/s10270_ll_h15_ad.png?w=360&h=270" group-title="Shopping",HSN 2
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
+
+#EXTINF:-1 tvg-id="Jewelry.Television.us2" tvg-logo="https://dtil.tmsimg.com/assets/s16604_ll_h15_ab.png?w=360&h=270" group-title="Shopping",Jewelry TV
+https://content.jwplatform.com/live/broadcast/oe7UD7Ag.m3u8
+
+#EXTINF:-1 tvg-id="QVC.us@SD" tvg-logo="https://images.pluto.tv/channels/5bdcdf1e851dd5632e2c11d1/colorLogoPNG.png" group-title="Shopping",QVC
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8
+
+#EXTINF:-1 tvg-id="QVC2.us@SD" tvg-logo="https://images.pluto.tv/channels/67817323dd7846fe546940dd/colorLogoPNG.png" group-title="Shopping",QVC2
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
+
+#EXTINF:-1 tvg-id="QVC3.us2" tvg-logo="https://dtil.tmsimg.com/assets/s101260_ll_h15_ab.png?w=360&h=270" group-title="Shopping",QVC3
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
