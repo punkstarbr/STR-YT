@@ -1,9 +1,5 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz" x-tvg-url="https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz" tvg-rec="28" catchup-days="28" catchup="shift"
-# Atualizado e validado com FFmpeg em 01/01/2027; canais offline removidos, links substitutos testados e IDs verificados no EPG de hoje.
-# UK Freeview TV: BBC One/Two/Four, ITV2/3/4, Channel 4/5, E4 e S4C usam links alternativos testados apos os antigos falharem; BBC Three usa o unico link testado.
-# UK Freeview Radio: endpoints BBC antigos (a.files.bbci.co.uk) retornavam 403/410; substituidos pelos fluxos HLS atuais testados.
-# Canais FTA relevantes: GB News HD, Al Jazeera English HD, PBS America e True Crime UK (Freeview, com programacao de hoje no EPG).
-# KBS World removido: o link exibia promocao da Cinerama (nao KBS) e o unico alternativo publico testado estava inacessivel.
+
 # Parlamento NZ/India Today usam NZ1/IN4; Turquia usa TR1/AL1 conforme o ID real compativel com a programacao de hoje.
 #EXTINF:-1 tvg-id="BBCOneLondonHD.uk" tvg-name="BBC One London HD" tvg-chno="1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-one-uk.png" group-title="UK | Freeview TV",BBC One London HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
