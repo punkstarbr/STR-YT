@@ -24,12 +24,6 @@ https://gitlab.com/movrey/movrel/-/raw/main/sexta.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
 
-#EXTINF:-1 tvg-id="ChileVision.cl" tvg-name="Chilevisión" group-title="CHILE - NACIONAIS" tvg-logo="https://www.chilevision.cl/_templates/globals/img/logo.png",Chilevisión
-http://15.204.246.24:8080/CHVHD/index.m3u8
-
-#EXTINF:-1 tvg-id="TVN.cl" tvg-name="TVN Chile" group-title="CHILE - NACIONAIS" tvg-logo="https://raw.githubusercontent.com/punkstarbr/STR-YT/main/logos/tvn_chile.png",TVN Chile (1080p)
-http://15.204.246.24:8080/TVNHD/index.m3u8
-
 #EXTINF:-1 tvg-id="Trece.es" tvg-name="Trece TV" group-title="ESPANHA - NACIONAIS" tvg-logo="https://graph.facebook.com/13tv/picture?width=200&height=200",Trece TV
 https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
 
