@@ -3,7 +3,7 @@
 #EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV HD" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",KCTV (Korean Central TV) (1080p HD)
 https://live.koryocdn.org/kctv/index.m3u8
 
-#EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@HD" group-title="🇰🇵 Coreia do Norte" tvg-logo="https://koryofront.org/kctv-logo.png",Korean Central Television (KCTV) (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="KCTV" tvg-name="Korean Central Television (KCTV)" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",Korean Central Television (KCTV) (1080p) [Not 24/7]
 https://stream.intchoson.com/kctv/main_stream.m3u8
 
 #EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV SD" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="🇰🇵 Coreia do Norte",Korean Central Television (KCTV) (576p)
@@ -11,26 +11,14 @@ https://stream.intchoson.com/kctv/main_stream.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 https://streamer.nknews.org/tvdash/stream.mpd
 
+#EXTINF:-1 tvg-id="" tvg-name="Mansudae TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8c/Mansudae_Television_logo.png/revision/latest?cb=20260924042654&format=original" group-title="🇰🇵 Coreia do Norte",Mansudae TV (Fim de Semana) (1080p)
+https://live.koryocdn.org/mansudae/89132171/video.m3u8
 
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-id="RyongnamsanTelevision.kp@HD" group-title="🇰🇵 Coreia do Norte" tvg-logo="https://koryofront.org/ryongnamsan-logo.png",Ryongnamsan Television SD (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="Ryongnamsan" tvg-name="Ryongnamsan Television" tvg-logo="https://koryofront.org/ryongnamsan-logo.png" group-title="🇰🇵 Coreia do Norte",Ryongnamsan Television (1080p) [Not 24/7]
 https://live.koryocdn.org/ryongnamsan/index.m3u8
 
-#EXTINF:-1 tvg-id="SportsTelevision.kp@HD" group-title="🇰🇵 Coreia do Norte" tvg-logo="https://koryofront.org/sports-logo.png",Sports Television (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="SportsTV" tvg-name="Sports Television" tvg-logo="https://koryofront.org/sports-logo.png" group-title="🇰🇵 Coreia do Norte",Sports Television (Athletic TV) (1080p) [Not 24/7]
 https://live.koryocdn.org/sports/index.m3u8
-
-#EXTINF:-1 tvg-id="Mansudae" tvg-name="Mansudae TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Mansudae_TV_logo.png" group-title="🇰🇵 Coreia do Norte",Mansudae TV (Fim de Semana)
-https://live.koryocdn.org/mansudae/index.m3u8
-
-#EXTINF:-1 tvg-id="Ryongnamsan" tvg-name="Ryongnamsan TV" tvg-logo="https://koryofront.org/ryongnamsan-logo.png" group-title="🇰🇵 Coreia do Norte",Ryongnamsan TV (Educação)
-http://122.202.129.136:1935/live/ch4/playlist.m3u8
 
 
 
